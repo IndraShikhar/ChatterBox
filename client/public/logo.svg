@@ -1,0 +1,12 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Circle with lower-right quadrant cut out -->
+  <path d="
+    M60,60
+    m-50,0
+    a50,50 0 1,0 100,0
+    a50,50 0 0,0 -50,-50
+    L60,60
+    Z
+  " fill="#6C63FF"
+  transform="rotate(180 60 60)"/>
+</svg>
