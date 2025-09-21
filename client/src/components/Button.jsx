@@ -3,10 +3,10 @@ const buttonVariants = {
     secondary: 'bg-info hover:bg-gray-700 text-white font-bold py-2 px-4 ',
 }
 
-function Button({ type, children }) {
+function Button({ type, children, className }) {
     const base = "cursor-pointer rounded-xl"
     return (
-        <button className={`${base} ${buttonVariants[type]}`}>
+        <button className={`${base} ${buttonVariants[type]} ${className}`}>
             <span>{children}</span>
         </button>
     )
