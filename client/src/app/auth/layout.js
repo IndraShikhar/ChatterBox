@@ -1,3 +1,4 @@
+import Logo from "@/components/Logo";
 import Spline from "@splinetool/react-spline/next";
 import Image from "next/image";
 
@@ -7,15 +8,7 @@ export default function Layout({ children }) {
       <nav className="px-4 py-4 top-0 z-50 bg-bg">
         <ul className="flex gap-4 text-sm md:text-base md:gap-8">
           <li className="justify-center mr-auto">
-            <a href="#" className="flex items-center gap-2">
-              <Image
-                src="/logo.svg"
-                alt="ChatterBox LOGO"
-                width={48}
-                height={48}
-              />
-              <h1 className="text-xl font-bold">ChatterBox</h1>
-            </a>
+            <Logo />
           </li>
         </ul>
       </nav>

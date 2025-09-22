@@ -1,6 +1,8 @@
 import Button from "@/components/Button";
+import Logo from "@/components/Logo";
 import { MessageCircleMore, Paperclip, Users } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 
 function Li({ children, className }) {
   return (
@@ -46,15 +48,7 @@ export default function Home() {
       <nav className="px-4 py-4 sticky top-0 z-50 bg-bg">
         <ul className="flex gap-4 text-sm md:text-base md:gap-8">
           <Li className="justify-center mr-auto">
-            <a href="#" className="flex items-center gap-2">
-              <Image
-                src="/logo.svg"
-                alt="ChatterBox LOGO"
-                width={48}
-                height={48}
-              />
-              <h1 className="text-xl font-bold">ChatterBox</h1>
-            </a>
+            <Logo />
           </Li>
           <Li>
             <a href="#hero">Home</a>
@@ -67,14 +61,18 @@ export default function Home() {
           </Li>
           <ul className="ml-auto flex items-center gap-4 text-sm md:text-base">
             <Li>
-              <Button type={"secondary"} href="#Login">
-                Login
-              </Button>
+              <Link href="/auth/login">
+                <Button type={"secondary"} href="#Login">
+                  Login
+                </Button>
+              </Link>
             </Li>
             <Li>
-              <Button type={"primary"} href="#Signup">
-                Signup
-              </Button>
+              <Link href={"/auth/signup"}>
+                <Button type={"primary"} href="#Signup">
+                  Signup
+                </Button>
+              </Link>
             </Li>
           </ul>
         </ul>
@@ -92,7 +90,9 @@ export default function Home() {
               conversations.
             </p>
           </div>
-          <Button type={"primary"}>Get Started for Free</Button>
+          <Link href={"/auth/signup"}>
+            <Button type={"primary"}>Get Started for Free</Button>
+          </Link>
         </Section>
         <Section id="features" className={"py-12 md:py-20"}>
           <div className="text-center">
@@ -128,7 +128,9 @@ export default function Home() {
               Join ChatterBox today and start connecting with friends, family.
               and colleagues like never before.
             </p>
-            <Button type={"primary"}>Sign Up Now</Button>
+            <Link href={"/auth/signup"}>
+              <Button type={"primary"}>Sign Up Now</Button>
+            </Link>
           </div>
         </Section>
       </main>
