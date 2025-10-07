@@ -1,6 +1,6 @@
 const buttonVariants = {
-    primary: 'bg-primary/80 hover:bg-primary text-white font-bold py-2 px-4  ',
-    secondary: 'bg-info hover:bg-gray-700 text-white font-bold py-2 px-4 ',
+    primary: 'bg-primary/80 hover:bg-primary text-white text-sm font-bold py-2 px-6  ',
+    secondary: 'bg-info hover:bg-gray-700 text-white text-sm font-bold py-2 px-6 ',
 }
 
 function Button({ type, children, className }) {
