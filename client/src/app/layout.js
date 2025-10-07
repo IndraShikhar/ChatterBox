@@ -1,6 +1,7 @@
 import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
-import ThemeWrapper from "@/utils/ThemeWrapper";
+import Providers from "./Providers";
+import { useSelector } from "react-redux";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   variable: "--font-plus-jakarta-sans",
@@ -16,7 +17,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className={`${plusJakartaSans.variable} antialiased`}>
-        <ThemeWrapper>{children}</ThemeWrapper>
+        <Providers>{children}</Providers>
       </body>
     </html>
   );
