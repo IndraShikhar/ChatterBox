@@ -1,4 +1,4 @@
-function Input({ label, type, placeholder }) {
+function Input({ label, type, placeholder, message, error }) {
     return (
         <div className="flex flex-col gap-2">
             <label className="text-sm font-bold">{label}</label>
@@ -11,6 +11,8 @@ function Input({ label, type, placeholder }) {
                 spellCheck={false}   // ✅ Correct casing
                 autoComplete="off"
             />
+            {message && <p className="text-sm text-gray-500">{message}</p>}
+            {error && <p className="text-sm text-red-500">{error}</p>}
         </div>
     );
 }
