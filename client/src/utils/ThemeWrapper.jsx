@@ -12,11 +12,11 @@ export function useTheme() {
 export default function ThemeWrapper({ children }) {
     const [theme, setTheme] = useState('light');
 
-    useEffect(() => {
-        const systemTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? 'dark' : 'light';
-        setTheme(systemTheme);
-        document.documentElement.setAttribute('data-theme', systemTheme);
-    }, []);
+    // useEffect(() => {
+    //     const systemTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? 'dark' : 'light';
+    //     setTheme(systemTheme);
+    //     document.documentElement.setAttribute('data-theme', systemTheme);
+    // }, []);
 
     // Optional: listen to system change (if no manual override)
     useEffect(() => {

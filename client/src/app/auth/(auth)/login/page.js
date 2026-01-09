@@ -1,8 +1,12 @@
+"use client";
+
 import Button from "@/components/Button";
 import Input from "@/components/Input";
-import Link from "next/link";
+import { useRouter } from "next/navigation";
 
-function page() {
+function Page() {
+  const router = useRouter();
+
   return (
     <div className="w-1/2 xl:w-1/3 flex flex-col items-center gap-8 justify-center px-10">
       <div className="text-center flex flex-col gap-2 ">
@@ -33,15 +37,15 @@ function page() {
       </div>
       <p className="text-center">
         Don&apos;t have an account yet?{" "}
-        <Link
-          href="/auth/signup"
+        <button
+          onClick={() => router.push("/auth/signup")}
           className="text-bg-light font-bold hover:text-bg-dark hover:underline"
         >
           Sign Up
-        </Link>
+        </button>
       </p>
     </div>
   );
 }
 
-export default page;
+export default Page;

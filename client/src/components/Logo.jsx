@@ -1,16 +1,16 @@
 import Link from "next/link";
 import Image from "next/image";
 
-function Logo() {
+function Logo({ compact = false, redirect = true, onClick = null }) {
     return (
-        <Link href="/" className="flex items-center gap-2">
+        <Link href={redirect ? "/" : ""} className="flex items-center gap-2" onClick={onClick}>
             <Image
                 src="/logo.svg"
                 alt="ChatterBox LOGO"
                 width={48}
                 height={48}
             />
-            <h1 className="text-xl font-bold">ChatterBox</h1>
+            {!compact && <h1 className="text-xl font-bold">ChatterBox</h1>}
         </Link>
     )
 }
