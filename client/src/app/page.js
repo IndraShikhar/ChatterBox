@@ -1,7 +1,6 @@
 import Button from "@/components/Button";
 import Logo from "@/components/Logo";
 import { MessageCircleMore, Paperclip, Users } from "lucide-react";
-import Image from "next/image";
 import Link from "next/link";
 
 function Li({ children, className }) {

@@ -3,6 +3,11 @@ const buttonVariants = {
     secondary: 'bg-info hover:bg-gray-700 text-white text-sm font-bold py-2 px-6 ',
 }
 
+// Button Component
+// Props:
+// type: 'primary' | 'secondary'
+// children: React.ReactNode
+// className: string (optional)
 function Button({ type, children, className }) {
     const base = "cursor-pointer rounded-xl"
     return (

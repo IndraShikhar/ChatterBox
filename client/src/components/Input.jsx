@@ -1,3 +1,10 @@
+// Input Component
+// Props:
+// - label: string
+// - type: string
+// - placeholder: string
+// - message: string (optional)
+// - error: string (optional)
 function Input({ label, type, placeholder, message, error }) {
     return (
         <div className="flex flex-col gap-2">

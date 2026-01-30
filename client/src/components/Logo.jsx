@@ -1,6 +1,11 @@
 import Link from "next/link";
 import Image from "next/image";
 
+// Logo Component
+// Props:
+// - compact: boolean
+// - redirect: boolean
+// - onClick: function (optional)
 function Logo({ compact = false, redirect = true, onClick = null }) {
     return (
         <Link href={redirect ? "/" : ""} className="flex items-center gap-2" onClick={onClick}>
