@@ -54,3 +54,9 @@ Thumbs.db
 # Temporary folders
 tmp/
 temp/
+
+/generated/prisma
+
+/src/generated/prisma
+
+/src/generated/prisma
